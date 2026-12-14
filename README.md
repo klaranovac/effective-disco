@@ -1,2 +1,3 @@
 # effective-disco
-ahoj jak se mas 
+ahoj jak se mas
+rekni co delas
